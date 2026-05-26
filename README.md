@@ -108,7 +108,7 @@ frontend/
 ### 2. Installation
 ```bash
 # Clone the repository
-git clone https://github.com/nikhilJaiswal7/Biteverse.git
+git clone https://github.com/YOUR_USERNAME/Biteverse.git
 
 # Install Backend Dependencies
 cd backend
@@ -139,5 +139,3 @@ npm run dev
 ```
 
 ---
-
-Developed with ❤️ by [Nikhil Jaiswal](https://github.com/nikhilJaiswal7).
