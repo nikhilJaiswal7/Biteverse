@@ -108,7 +108,7 @@ frontend/
 ### 2. Installation
 ```bash
 # Clone the repository
-git clone https://github.com/nikhilJaiswal7/Youtube-project-food-view.git
+git clone https://github.com/nikhilJaiswal7/Biteverse.git
 
 # Install Backend Dependencies
 cd backend
